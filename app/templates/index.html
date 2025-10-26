@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <h1>Welcome to RJ Tech Arena</h1>
+        <p class="lead">Empowering minds through technology education and innovative software solutions</p>
+        <div class="mt-4">
+            <a href="{{ url_for('main.courses') }}" class="btn btn-primary me-3">Explore Courses</a>
+            <a href="{{ url_for('main.software_delivery') }}" class="btn btn-outline-primary">Our Services</a>
+        </div>
+    </div>
+</section>
+
+<section class="features py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Why Choose RJ Tech Arena?</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Expert Training</h3>
+                        <p class="card-text">Learn from industry professionals with years of real-world experience.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Software Solutions</h3>
+                        <p class="card-text">Custom software development and delivery services for your business needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card course-card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Practical Learning</h3>
+                        <p class="card-text">Hands-on projects and real-world applications in every course.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="latest-courses py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Featured Courses</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card course-card">
+                    <div class="card-body">
+                        <h4>Web Development</h4>
+                        <p>Learn modern web development with HTML, CSS, and JavaScript.</p>
+                        <a href="{{ url_for('main.courses') }}" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card course-card">
+                    <div class="card-body">
+                        <h4>Python Programming</h4>
+                        <p>Master Python programming from basics to advanced concepts.</p>
+                        <a href="{{ url_for('main.courses') }}" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card course-card">
+                    <div class="card-body">
+                        <h4>Data Science</h4>
+                        <p>Explore data analysis, machine learning, and visualization.</p>
+                        <a href="{{ url_for('main.courses') }}" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

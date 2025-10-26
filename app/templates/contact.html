@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="contact-header py-5 bg-light">
+    <div class="container">
+        <h1 class="text-center">Contact Us</h1>
+        <p class="text-center lead">Get in touch with us for any queries or collaborations</p>
+    </div>
+</section>
+
+<section class="contact-form-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="contact-info mb-4">
+                    <h3>Our Office</h3>
+                    <address>
+                        <p><strong>RJ Tech Arena</strong></p>
+                        <p>123 Tech Street</p>
+                        <p>Innovation District</p>
+                        <p>Tech City, TC 12345</p>
+                    </address>
+                    
+                    <h4>Contact Details</h4>
+                    <p>Email: info@rjtecharena.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                    
+                    <h4>Business Hours</h4>
+                    <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    <p>Saturday: 10:00 AM - 2:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <form class="contact-form needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" required>
+                        <div class="invalid-feedback">
+                            Please enter your name.
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" required>
+                        <div class="invalid-feedback">
+                            Please enter a valid email address.
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <select class="form-select" id="subject" required>
+                            <option value="">Choose...</option>
+                            <option value="course">Course Inquiry</option>
+                            <option value="software">Software Development</option>
+                            <option value="consulting">Consulting</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <div class="invalid-feedback">
+                            Please select a subject.
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="5" required></textarea>
+                        <div class="invalid-feedback">
+                            Please enter your message.
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="map-section py-5 bg-light">
+    <div class="container">
+        <h3 class="text-center mb-4">Find Us</h3>
+        <div class="map-container">
+            <!-- Add your map integration here -->
+            <div class="map-placeholder text-center p-5 bg-secondary text-white">
+                Map Integration Placeholder
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

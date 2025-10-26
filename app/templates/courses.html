@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="courses-header py-5 bg-light">
+    <div class="container">
+        <h1 class="text-center">Our Courses</h1>
+        <p class="text-center lead">Discover our comprehensive range of technology courses</p>
+        
+        <div class="filter-buttons text-center my-4">
+            <button class="btn btn-primary filter-btn active" data-filter="all">All</button>
+            <button class="btn btn-primary filter-btn" data-filter="web">Web Development</button>
+            <button class="btn btn-primary filter-btn" data-filter="programming">Programming</button>
+            <button class="btn btn-primary filter-btn" data-filter="data">Data Science</button>
+        </div>
+    </div>
+</section>
+
+<section class="courses-list py-5">
+    <div class="container">
+        <div class="row">
+            <!-- Web Development Courses -->
+            <div class="col-md-4 mb-4">
+                <div class="card course-card" data-category="web">
+                    <div class="card-body">
+                        <h4>Frontend Development</h4>
+                        <p>HTML, CSS, JavaScript, and modern frameworks</p>
+                        <ul class="list-unstyled">
+                            <li>✓ Responsive Design</li>
+                            <li>✓ Modern JavaScript</li>
+                            <li>✓ React Framework</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Course Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="card course-card" data-category="web">
+                    <div class="card-body">
+                        <h4>Backend Development</h4>
+                        <p>Server-side programming and databases</p>
+                        <ul class="list-unstyled">
+                            <li>✓ Node.js</li>
+                            <li>✓ Express.js</li>
+                            <li>✓ MongoDB</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Course Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Programming Courses -->
+            <div class="col-md-4 mb-4">
+                <div class="card course-card" data-category="programming">
+                    <div class="card-body">
+                        <h4>Python Programming</h4>
+                        <p>Complete Python development course</p>
+                        <ul class="list-unstyled">
+                            <li>✓ Basic to Advanced</li>
+                            <li>✓ Object-Oriented Programming</li>
+                            <li>✓ Web Frameworks</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Course Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Science Courses -->
+            <div class="col-md-4 mb-4">
+                <div class="card course-card" data-category="data">
+                    <div class="card-body">
+                        <h4>Data Analysis</h4>
+                        <p>Learn data analysis with Python</p>
+                        <ul class="list-unstyled">
+                            <li>✓ Pandas & NumPy</li>
+                            <li>✓ Data Visualization</li>
+                            <li>✓ Statistical Analysis</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary">Course Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="course-features py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Course Features</h2>
+        <div class="row">
+            <div class="col-md-3 text-center">
+                <div class="feature-box">
+                    <h4>Expert Instructors</h4>
+                    <p>Learn from industry professionals</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-box">
+                    <h4>Hands-on Projects</h4>
+                    <p>Build real-world applications</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-box">
+                    <h4>Certificate</h4>
+                    <p>Get certified upon completion</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="feature-box">
+                    <h4>Job Support</h4>
+                    <p>Career guidance and support</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

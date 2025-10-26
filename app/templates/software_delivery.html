@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="software-delivery-header py-5 bg-light">
+    <div class="container">
+        <h1 class="text-center">Software Delivery Services</h1>
+        <p class="text-center lead">Custom software solutions for your business needs</p>
+    </div>
+</section>
+
+<section class="services py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="service-box">
+                    <h3>Custom Development</h3>
+                    <p>Tailored software solutions designed specifically for your business requirements.</p>
+                    <ul class="list-unstyled">
+                        <li>✓ Web Applications</li>
+                        <li>✓ Mobile Apps</li>
+                        <li>✓ Enterprise Software</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="service-box">
+                    <h3>Cloud Solutions</h3>
+                    <p>Modern cloud-based applications and infrastructure setup.</p>
+                    <ul class="list-unstyled">
+                        <li>✓ Cloud Migration</li>
+                        <li>✓ AWS/Azure Services</li>
+                        <li>✓ Cloud Optimization</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="service-box">
+                    <h3>Consulting</h3>
+                    <p>Expert technical consulting and architecture design.</p>
+                    <ul class="list-unstyled">
+                        <li>✓ Technical Assessment</li>
+                        <li>✓ Architecture Design</li>
+                        <li>✓ Technology Selection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="process py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Our Development Process</h2>
+        <div class="row">
+            <div class="col-md-3 text-center">
+                <div class="process-step">
+                    <h4>1. Requirements</h4>
+                    <p>Detailed analysis and documentation of your needs</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="process-step">
+                    <h4>2. Design</h4>
+                    <p>Architecture and UI/UX design</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="process-step">
+                    <h4>3. Development</h4>
+                    <p>Agile development with regular updates</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="process-step">
+                    <h4>4. Delivery</h4>
+                    <p>Testing, deployment, and maintenance</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta py-5">
+    <div class="container text-center">
+        <h2>Ready to Start Your Project?</h2>
+        <p class="lead">Let's discuss how we can help you achieve your goals</p>
+        <a href="{{ url_for('main.contact') }}" class="btn btn-primary btn-lg mt-3">Contact Us</a>
+    </div>
+</section>
+{% endblock %}
